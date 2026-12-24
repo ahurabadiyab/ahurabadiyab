@@ -178,3 +178,29 @@ I am open to professional collaborations, creative projects, and technical oppor
 
 Feel free to explore my work or get in touch.
 
+---
+
+## 🚀 Featured Projects
+
+### 01. Electro Metal
+**Industrial & Technology Website**
+
+A project associated with the industrial and technical field.
+
+- Website: https://electrometal.ir
+- Focus: Web, Digital Design & Technology
+
+### 02. Honara Land
+**Creative & Digital Project**
+
+A project connected to creative activities and digital experiences.
+
+- Website: https://honaraland.ir
+- Focus: Web Design & Digital Creativity
+
+---
+
+## 📌 More Projects
+
+Explore my repository for more technical experiments, creative work, and future projects.
+
