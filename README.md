@@ -1,5 +1,7 @@
 <div align="center">
-
+<p align="center">
+  <img src="assets/banner.svg" alt="Ahoora Badyab - Creative Mind Technical Vision" width="100%">
+</p>
 # AHOORA BADIYAB
 
 ### Creative Mind. Technical Vision.
