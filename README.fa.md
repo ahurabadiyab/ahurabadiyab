@@ -1,4 +1,7 @@
 <div dir="rtl" align="right">
+  <p align="center">
+  <img src="assets/banner.svg" alt="Ahoora Badyab - Creative Mind Technical Vision" width="100%">
+</p>
 
 # اهورا بادیاب | AHOORA BADIYAB
 
