@@ -1,0 +1,100 @@
+<div align="center">
+
+# AHOORA BADIYAB
+
+### Creative Mind. Technical Vision.
+
+**Multidisciplinary Creative · Web Creator · Electronics Enthusiast · Musician**
+
+[![Website — Electro Metal](https://img.shields.io/badge/Website-Electro%20Metal-24292f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://electrometal.ir)
+[![Website — Honara Land](https://img.shields.io/badge/Website-Honara%20Land-24292f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://honaraland.ir)
+
+[English](README.md) · [فارسی](README.fa.md)
+
+</div>
+
+---
+
+## About
+
+Hi, I'm **Ahoora Badyab** — known professionally as **Ahoora**.
+
+I'm a multidisciplinary creator working across **graphic design, website creation, electronics, and music**. I enjoy bringing visual ideas and technical thinking together, learning through hands-on projects, and turning concepts into practical outcomes.
+
+My interests span visual communication and digital artwork, WordPress-based websites, electronic systems, and music production and performance.
+
+I'm open to **relevant creative and technical collaborations**. For project enquiries, please use the contact details or links you choose to publish on this profile.
+
+## Areas of Activity
+
+### Graphic Design
+
+I use visual design tools to create and refine digital graphics, communicate ideas visually, and develop creative assets.
+
+- Adobe Photoshop
+- Adobe Illustrator
+- Image editing and visual composition
+- Digital artwork and design exploration
+
+### Web Design & WordPress
+
+I work with WordPress and am interested in building, customizing, and improving websites and digital experiences.
+
+- WordPress
+- Website design and customization
+- Theme and layout exploration
+- Content-focused digital experiences
+
+### Electronics
+
+Electronics is an important part of my technical interests and practical learning. I explore electronic components, circuits, hardware, and hands-on projects.
+
+- Electronic components and circuit fundamentals
+- Hardware exploration
+- Practical electronics projects
+- Learning and experimentation with electronic systems
+
+### Music & Audio
+
+Music is another part of my creative work. I explore music creation, composition, and vocal performance.
+
+- FL Studio
+- Music production and composition
+- Singing and vocal performance
+- Songwriting and creative audio work
+
+## Websites
+
+| Website | Description |
+|---|---|
+| [electrometal.ir](https://electrometal.ir) | Website/project associated with my work |
+| [honaraland.ir](https://honaraland.ir) | Website/project associated with my work |
+
+## Tools
+
+<p>
+  <img alt="Adobe Photoshop" src="https://img.shields.io/badge/Photoshop-001E36?style=flat-square&logo=adobephotoshop&logoColor=31A8FF" />
+  <img alt="Adobe Illustrator" src="https://img.shields.io/badge/Illustrator-330000?style=flat-square&logo=adobeillustrator&logoColor=FF9A00" />
+  <img alt="FL Studio" src="https://img.shields.io/badge/FL%20Studio-222222?style=flat-square&logo=flstudio&logoColor=white" />
+  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" />
+</p>
+
+## Currently
+
+- Developing my skills through practical creative and technical work.
+- Exploring projects that connect design, web technologies, electronics, and music.
+- Building and documenting selected projects for my portfolio.
+
+## Contact
+
+For professional enquiries and collaboration, you can reach me through the websites linked above. Additional contact and social links will be added here when ready.
+
+---
+
+<div align="center">
+
+**Design · Technology · Electronics · Music**
+
+*Thanks for visiting my profile.*
+
+</div>
