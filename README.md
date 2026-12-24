@@ -7,7 +7,7 @@
     <a href="README.fa.md">فارسی</a>
   </p>
 
-  # AHOORA BADIYAB
+  # AHURA BADIYAB
 
   ### Creative Mind. Technical Vision.
 
