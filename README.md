@@ -29,6 +29,7 @@ I'm a multidisciplinary creator working across **graphic design, web development
 My interests include digital design, WordPress development, electronic systems, music production, and creative problem-solving.
 
 I'm open to relevant creative and technical collaborations.
+My model year is 2010.
 
 ---
 
