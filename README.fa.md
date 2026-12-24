@@ -157,6 +157,19 @@
 | تولید موسیقی | FL Studio |
 | الکترونیک | قطعات و مدارهای الکترونیکی |
 
+### 🎨 طراحی گرافیک
+![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-001E36?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF)
+![Illustrator](https://img.shields.io/badge/Adobe_Illustrator-330000?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00)
+
+### 🌐 طراحی وب
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+
+### 🎵 آهنگ‌سازی و تولید موسیقی
+![FL Studio](https://img.shields.io/badge/FL_Studio-111111?style=for-the-badge&logo=flstudio&logoColor=F9B233)
+
+### ⚡ الکترونیک
+![Electronics](https://img.shields.io/badge/Electronics-Hardware-34495E?style=for-the-badge&logo=arduino&logoColor=white)
+
 ---
 
 ## 💼 پروژه‌ها و فعالیت‌های منتخب
