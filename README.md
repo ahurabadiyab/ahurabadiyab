@@ -157,6 +157,19 @@ Music creation, recording, and digital audio production.
 | Music | FL Studio |
 | Electronics | Electronic Components & Circuits |
 
+### 🎨 Graphic Design
+![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-001E36?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF)
+![Illustrator](https://img.shields.io/badge/Adobe_Illustrator-330000?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00)
+
+### 🌐 Web Development
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+
+### 🎵 Music Production
+![FL Studio](https://img.shields.io/badge/FL_Studio-111111?style=for-the-badge&logo=flstudio&logoColor=F9B233)
+
+### ⚡ Electronics
+![Electronics](https://img.shields.io/badge/Electronics-Hardware-34495E?style=for-the-badge&logo=arduino&logoColor=white)
+
 ---
 
 ## 🤝 Collaboration
