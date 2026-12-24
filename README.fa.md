@@ -2,6 +2,11 @@
   <p align="center">
   <img src="assets/banner.svg" alt="Ahoora Badyab - Creative Mind Technical Vision" width="100%">
 </p>
+<p align="center">
+  <a href="README.md">English</a>
+  |
+  <a href="README.fa.md">فارسی</a>
+</p>
 
 # اهورا بادیاب | AHOORA BADIYAB
 
