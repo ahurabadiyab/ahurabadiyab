@@ -100,3 +100,63 @@ For professional enquiries and collaboration, you can reach me through the websi
 *Thanks for visiting my profile.*
 
 </div>
+
+---
+
+## 🧩 Areas of Expertise
+
+### 🎨 Graphic Design
+Creative visual design and digital content production.
+
+- Adobe Photoshop
+- Adobe Illustrator
+- Photo Editing & Manipulation
+- Visual Composition
+- Digital Artwork
+
+### 🌐 Web Development
+Website creation, customization, and digital experiences.
+
+- WordPress
+- Website Design
+- WordPress Customization
+- Website Management
+
+### ⚡ Electronics
+Practical electronics, technical exploration, and hardware projects.
+
+- Electronic Circuits
+- Electronic Components
+- Circuit Analysis
+- Hardware Troubleshooting
+- Electronics Projects
+
+### 🎵 Music & Audio Production
+Music creation, recording, and digital audio production.
+
+- FL Studio
+- Music Production
+- Beat Making
+- Songwriting
+- Vocal Performance
+- Audio Editing
+
+---
+
+## 🛠️ Tools & Technologies
+
+| Category | Tools |
+|---|---|
+| Graphic Design | Photoshop, Illustrator |
+| Web | WordPress |
+| Music | FL Studio |
+| Electronics | Electronic Components & Circuits |
+
+---
+
+## 🤝 Collaboration
+
+I am open to professional collaborations, creative projects, and technical opportunities across my areas of interest.
+
+Feel free to explore my work or get in touch.
+
